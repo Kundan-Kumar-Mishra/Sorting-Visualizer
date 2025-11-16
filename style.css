@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Stack Sans Headline", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+
+}
+
+#mainContainer {
+    background: linear-gradient(#442f5e, #048bab);
+    height: 100vh;
+    width: 100vw;
+    overflow: auto;
+}
+
+.title {
+    text-align: center;
+    font-size: 1.7rem;
+    padding: 0.5rem;
+    color: white;
+    background-color: darkslateblue;
+}
+
+#buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+    transition: all 0.5s;
+}
+
+.menu {
+    padding: 0.3rem 0.5rem;
+    border-radius: 0.3rem;
+    border: none;
+    background-color: darkslateblue;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: -1px 1px 3px 1px #0ca8ab;
+    cursor: pointer;
+    outline: none;
+}
+
+.butt {
+    padding: 0.3rem 0.5rem;
+    border-radius: 0.3rem;
+    border: none;
+    background-color: darkslateblue;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: -1px 1px 3px 1px #0ca8ab;
+    cursor: pointer;
+}
+
+.algo_butt,
+.size_butt,
+.speed_butt {
+    border: none;
+    outline: none;
+    border-radius: 0.3rem;
+}
+
+.array_container {
+    width: 500px;
+    border: 2px solid #1919a06b;
+    height: 400px;
+    margin: 20px auto;
+    box-shadow: -2px 2px 3px 2px #1dacae;
+}
+
+.array {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    align-items: flex-end;
+}
+
+.block {
+    background-color: #2ec9cbf7;
+    height: 30px;
+    margin: 1px;
+    flex: 1;
+    transition: all 0.5s;
+}
+
+
+
+
+@media screen and (max-width: 480px) {
+    .title{
+        font-size: 1.4rem;
+    }
+
+    #buttons{
+        gap: 0.7rem;
+    }
+
+    .butt{
+        font-size: 0.8rem;
+        border-radius: 0.2rem;
+    }
+
+    .menu{
+        font-size: 0.8rem;
+    }
+
+    .array_container{
+        width: 90%;
+        height: 60%;
+    }
+
+    .block{
+        margin: 1.5px;
+    }
+
+    .array{
+        padding: 6px;
+    }
+}

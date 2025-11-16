@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>sorting visualizer</title>
+</head>
+
+<body>
+    <div id="mainContainer">
+        <div id="navbar">
+            <h1 class="title">Sorting Visulazier</h1>
+            <div id="buttons">
+                <button class="butt" onclick="generateArray()">Generate Array</button>
+                <button class="algo_butt">
+                    <select name="select sort algorithm" id="algo-menu" class="menu">
+                        <option value="0">Choose algorithm</option>
+                        <option value="Bubble Sort">Bubble Sort</option>
+                        <option value="Selection Sort">Selection Sort</option>
+                        <option value="Insertion Sort">Insertion Sort</option>
+                    </select>
+                </button>
+                <button class="size_butt">
+                    <select name="select array size" id="size-menu" class="menu">
+                        <option value="0">Size</option>
+                        <option value="10">10</option>
+                        <option value="15">15</option>
+                        <option value="20">20</option>
+                        <option value="25">25</option>
+                    </select>
+                </button>
+                <button class="speed_butt">
+                    <select name="speed of Visualization" id="speed-menu" class="menu">
+                        <option value="0">Speed</option>
+                        <option value="500">0.50x</option>
+                        <option value="375">0.75x</option>
+                        <option value="250">1x</option>
+                        <option value="100">2x</option>
+                    </select>
+                </button>
+                <button class="butt" onclick="sorting()">sort</button>
+            </div>
+        </div>
+
+        <div class="array_container">
+            <div class="array"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
